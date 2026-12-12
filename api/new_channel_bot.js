@@ -9,7 +9,7 @@ export default async function handler(req, res) {
 
     const CHARS = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_";
     const SHIFT = 27;
-
+ 
     function scramble(str) {
         return str.split('').map(c => {
             let idx = CHARS.indexOf(c);
